@@ -1,0 +1,29 @@
+.react-pdf__Page {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  position: relative;
+}
+
+.pdf-viewer {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  /* padding: 20px; */
+}
+
+.pdf-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  position: relative;
+}
+
+.highlight-overlay {
+  position: absolute;
+  pointer-events: auto;
+  z-index: 1000;
+}

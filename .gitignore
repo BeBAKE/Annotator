@@ -1,0 +1,71 @@
+# Root level .gitignore for PDF Annotators project
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Environment files (project-wide)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Package manager files (if using workspace-level package managers)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Documentation build outputs
+docs/_build/
+site/
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Archive files
+*.zip
+*.tar.gz
+*.rar
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# CI/CD
+.github/workflows/secrets.yml
+.gitlab-ci-local.yml
+
+# Project specific
+# Add any project-wide ignores here
